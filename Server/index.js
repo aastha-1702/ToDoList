@@ -7,7 +7,7 @@ const app = express()
 app.use(cors())
 app.use(express.json())
 
-mongoose.connect('mongodb://127.0.0.1:27017/TodoList')
+mongoose.connect('mongodb+srv://aasthapathak17:9369613211@mycluster.ldwxj.mongodb.net/?retryWrites=true&w=majority&appName=myCluster')
 
 app.get('/get', (req, res) => {
     TodoModel.find()
